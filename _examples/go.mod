@@ -2,7 +2,7 @@ module example
 
 go 1.24.0
 
-toolchain go1.24.2
+toolchain go1.26.11
 
 require github.com/goccy/go-zetasqlite v0.6.6
 

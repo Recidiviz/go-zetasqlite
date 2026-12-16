@@ -2,7 +2,7 @@ module github.com/goccy/go-zetasqlite/cmd/zetasqlite-cli
 
 go 1.26.0
 
-toolchain go1.26.10
+toolchain go1.26.11
 
 require (
 	github.com/chzyer/readline v1.5.1
